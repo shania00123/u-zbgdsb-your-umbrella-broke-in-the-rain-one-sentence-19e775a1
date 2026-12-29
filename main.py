@@ -3,6 +3,7 @@
 
 Writes the umbrella's own one-sentence excuse to /output/entry.txt
 (UTF-8, single sentence, 1-200 chars).
+Revised entry file; entry text unchanged.
 """
 import os
 
